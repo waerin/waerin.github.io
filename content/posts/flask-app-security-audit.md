@@ -15,8 +15,7 @@ scan it properly, SAST and DAST, and fix everything that came back.
 The short version: Semgrep found 4 issues, Bandit found 2, manual review
 found 5 more that no scanner flagged, and an OWASP ZAP active scan
 after the fixes produced 2 High alerts that turned out to be false
-positives I had to prove wrong. All 8 real findings are fixed and
-re-scanned clean.
+positives I had to prove wrong. Seven of the 8 real findings are fixed in code and re-scanned clean; the eighth, the server banner, is documented for deployment.
 
 ## The setup
 
@@ -73,7 +72,7 @@ nothing in a category is evidence, not absence of looking.
 
 ## The fixes
 
-All eight findings are fixed:
+Seven of the eight findings are fixed in code:
 
 - Debug mode off unless an environment variable turns it on
 - Secret key and admin password from environment variables, no default
